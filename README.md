@@ -37,3 +37,7 @@ My background in education trained me to measure human performance, run continuo
 
 **Tools:** `SQL` `Excel (Power Query)` `Power BI` `DAX`  
 **[View Project Repository & SQL Scripts →](./projects/customer-churn-analysis)** | **[Interactive Dashboard →](https://public.tableau.com/app/profile/jordan-taylor/churn-demo)**
+
+
+## Technical Skills & Analytical Toolkit
+| Category | Tools & Competencies|
