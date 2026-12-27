@@ -41,3 +41,9 @@ My background in education trained me to measure human performance, run continuo
 
 ## Technical Skills & Analytical Toolkit
 | Category | Tools & Competencies|
+| :--- | :--- |
+| **Data Analysis & Spreadsheets** | Microsoft Excel (Power Query, Pivot Tables, Dynamic Arrays, XLOOKUP), Google Sheets |
+| **Databases & Querying** | SQL (PostgreSQL, MySQL — Joins, CTEs, Window Functions, Aggregations) |
+| **Data Visualization & BI** | Power BI (DAX, Data Modeling), Tableau Public, Looker Studio |
+| **Research & Evaluation** | Survey Design, Primary & Secondary Research, A/B & Cohort Comparison, Thematic Coding, Literature Review |
+| **Business & Communication** | Requirements Gathering, KPI Definition, Executive Reporting, Stakeholder Presentations |
