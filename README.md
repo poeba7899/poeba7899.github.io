@@ -16,3 +16,5 @@
 Organizations don't just need analysts who can run queries—they need professionals who can ask the right questions, spot patterns in messy data, and explain *why it matters* to non-technical decision-makers.
 
 My background in education trained me to measure human performance, run continuous feedback loops, and present data-backed recommendations to leadership, parents, and cross-functional teams. Today, I apply those instincts to **market research, operational KPI tracking, customer segmentation, and program evaluation**.
+
+
