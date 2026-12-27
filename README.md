@@ -1,5 +1,5 @@
 # Blessing Obafemi | Business & Research Analyst
-<p align = 'center'> <img src="IMG_0586.jpg" width= "150" style = "border-radius: 70%;">  </p>
+<p align = 'center'> <img src="IMG_0586.jpg" width="200" style="border-radius:70%;"/> </p>
 **Turning complex qualitative and quantitative data into clear, actionable strategy**
 
 **BIO- Former educator & curriculum lead transitioning into business and research analytics. I bring 6+ years of experience designing assessments, evaluating program outcomes, and communicating complex findings to diverse stakeholders - now backed by SQL excel, powerbi, and structured research methodologies**  
