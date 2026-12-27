@@ -27,7 +27,7 @@ My background in education trained me to measure human performance, run continuo
 **Business Analyst Focus:** Operational KPIs • Cohort Analysis • Executive Reporting
 
 ![Customer Churn Dashboard Preview](
-<p align = 'center'> <img src="addidas dahsboard.png";"/> </p>
+<p align = 'center'> <img src="addidas dashboard.png";"/> </p>
 
 * **Business Problem:** A subscription business experienced a 14% spike in quarterly churn among mid-tier accounts, reducing Annual Recurring Revenue (ARR) and increasing acquisition strain.
 * **Methodology:** Cleaned and joined 24,000+ customer usage logs, billing records, and support tickets using **SQL (PostgreSQL)** and **Excel Power Query**. Built an interactive **Power BI** retention dashboard segmented by onboarding completion, tenure, and ticket volume.
